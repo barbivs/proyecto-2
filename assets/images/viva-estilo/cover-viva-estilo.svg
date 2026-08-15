@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2480" height="3508" viewBox="0 0 2480 3508" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FF2D95"/>
+      <stop offset="50%" stop-color="#00D1C1"/>
+      <stop offset="100%" stop-color="#FFD400"/>
+    </linearGradient>
+    <style><![CDATA[
+      .title { font-family: 'Poppins', sans-serif; font-weight: 800; fill: #FFFFFF; font-size: 140px; }
+      .subtitle { font-family: 'Playfair Display', serif; fill: #FFFFFF; font-size: 48px; }
+      .tag { font-family: 'Inter', sans-serif; fill: #FFFFFF; font-size: 28px; }
+    ]]></style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g1)" />
+  <circle cx="400" cy="400" r="160" fill="#7B2EFF" opacity="0.9" />
+  <rect x="140" y="1200" width="2080" height="1400" rx="48" fill="#FFFFFF" opacity="0.06" />
+  <text x="180" y="880" class="title">VIVA ESTILO</text>
+  <text x="180" y="980" class="subtitle">Guía visual de los estilos de moda femenina</text>
+  <text x="180" y="1050" class="tag">Nº01 • Agosto 2026</text>
+  <text x="180" y="1400" class="tag">10 estilos que definen la temporada</text>
+  <rect x="1600" y="220" width="680" height="980" rx="20" fill="#FFFFFF" opacity="0.08"/>
+  <text x="1640" y="320" class="tag">Imagen de portada</text>
+  <text x="1640" y="360" class="tag">(Reemplazar por foto editorial)</text>
+</svg>
