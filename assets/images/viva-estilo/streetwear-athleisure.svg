@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2480" height="3508" viewBox="0 0 2480 3508" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="s1" x1="0" x2="1"><stop offset="0%" stop-color="#00D1C1"/><stop offset="100%" stop-color="#FF2D95"/></linearGradient>
+    <style><![CDATA[
+      .h { font-family: 'Poppins', sans-serif; font-weight:700; fill:#222222; font-size:60px; }
+      .p { font-family: 'Inter', sans-serif; fill:#222222; font-size:28px; }
+    ]]></style>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFEDEB"/>
+  <rect x="120" y="140" width="2200" height="1600" rx="24" fill="url(#s1)" opacity="0.12"/>
+  <text x="160" y="240" class="h">Streetwear & Athleisure</text>
+  <text x="160" y="320" class="p">Comodidad que manda — reemplaza por foto editorial</text>
+  <rect x="160" y="420" width="1000" height="700" rx="12" fill="#FF2D95" opacity="0.14"/>
+  <rect x="1200" y="420" width="1000" height="700" rx="12" fill="#00D1C1" opacity="0.14"/>
+  <text x="160" y="1200" class="p">Placeholder de imagen: sustituir por "streetwear-athleisure" fotográfico</text>
+</svg>
